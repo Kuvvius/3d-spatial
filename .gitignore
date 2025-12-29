@@ -1,0 +1,96 @@
+# Model Weights and Checkpoints
+models/HY-WorldPlay/checkpoints/
+models/HY-WorldPlay/ckpts/
+models/HY-WorldPlay/*.ckpt
+models/HY-WorldPlay/*.pth
+models/HY-WorldPlay/*.pt
+models/HY-WorldPlay/*.safetensors
+models/sam-3d-objects/checkpoints/
+models/sam-3d-objects/*.ckpt
+models/sam-3d-objects/*.pth
+models/sam-3d-objects/*.pt
+models/sam-3d-objects/*.safetensors
+
+# Large model files
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# Output files
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.ply
+*.glb
+*.obj
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Temporary files
+*.tmp
+*.temp
+filelist.txt
+manifest.json
+
+# Cache
+.cache/
+*.cache
+
+# HuggingFace cache
+.huggingface/
+hf_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
